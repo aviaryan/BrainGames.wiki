@@ -30,6 +30,7 @@ You can configure these settings for each game individually.
     "negative": -20,
     "positive": 10
 }
+```
 
 In the above example, the game time of `Scrabble` has been set to 30 seconds and the number of questions to be asked in `Dictionary Game` is set to 5.
 
