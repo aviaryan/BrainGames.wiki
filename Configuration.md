@@ -1,0 +1,1 @@
+This page provides help on how you can config Brain Games
